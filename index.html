@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matei Eduard Gabriel — Computer Science graduate and developer.">
     <link rel="stylesheet" href="style/main.css">
     <title>Matei Eduard Gabriel</title>
 
@@ -11,48 +12,56 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/ro_lex-modified.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/ro_lex-modified.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/ro_lex-modified.png">
-    <link rel="manifest" href="images/ro_lex-modified.png">
     <link rel="mask-icon" href="images/ro_lex-modified.png" color="#5bbad5">
     <link rel="shortcut icon" href="images/ro_lex-modified.png">
-    
 
 
 </head>
 <body>
-    <div style="margin-top: 0px; padding-top: 0px" class="container">
-        <h1 id="welcome">Hello there!</h1>
+    <div class="container">
         <img class="pfp" src="images/pfp.png">
-        <h2 id="desc">I am Eduard, a student who has a strong passion for coding and developing innovative solutions for intricate problems.<br> Always eager to learn new skills and techniques to stay ahead of the curve.</h2>
+        <h1 class="welcome">Hello there!</h1>
+        <p class="desc">I'm Eduard, a recent Computer Science graduate from POLITEHNICA Bucharest with a strong passion for coding and developing innovative solutions for intricate problems. Always eager to learn new skills and techniques to stay ahead of the curve.</p>
+        <a class="cta" href="#contact">Get in touch</a>
     </div>
 
     <div class="container">
-        <h1 id="welcome">My Projects</h1>
-        <div class="project">
-            <h2 id="project-title">Pixel Royale</h2>
-            <p id="project-desc">Pixel Royale is an online collaborative drawing game that allows players to create pixel art together.</p>
-            <a href="https://pixelroyale.net">Visit the website</a>
-        </div>
-        <div class="project">
-            <h2 id="project-title">LexSpec</h2>
-            <p id="project-desc">Linux tool to view system information in Linux</p>
-            <a href="https://github.com/lexofficial29/LexSpec">Visit the website</a>
-        </div>
-        <div class="project">
-            <h2 id="project-title">ETarg</h2>
-            <p id="project-desc">Online advertising platform that allows highschool students to buy and sell<br> their used books to younger students which need them.</p>
+        <h1 class="welcome section-title">My Projects</h1>
+        <div class="projects">
+            <div class="project">
+                <h2 class="project-title">Pixel Royale</h2>
+                <p class="project-desc">Pixel Royale is an online collaborative drawing game that allows players to create pixel art together.</p>
+            </div>
+            <div class="project">
+                <h2 class="project-title">LexSpec</h2>
+                <p class="project-desc">A tool to view system information on Linux.</p>
+                <a class="project-link" href="https://github.com/lexofficial29/LexSpec">View on GitHub</a>
+            </div>
+            <div class="project">
+                <h2 class="project-title">ETarg</h2>
+                <p class="project-desc">Online advertising platform that allows highschool students to buy and sell their used books to younger students which need them.</p>
+            </div>
         </div>
     </div>
 
-    <div class="container">
-        <h1 id="contactme">Contact me</h1>
+    <div class="container" id="contact">
+        <h1 class="welcome section-title">Contact me</h1>
         <div class="contact">
-            <a href="mailto:matei.eduard@proton.me"><img class="contact-icon" src="images/email.png"></a>
-            <a href="https://www.linkedin.com/in/eduard-matei-4413531b8/"><img class="contact-icon" src="images/linkedin.png"></a>
-            <a href="https://discord.com/users/244141830466174976"><img class="contact-icon" src="images/discord.webp"></a>
-            <a href="https://github.com/lexofficial29"><img class="contact-icon" src="images/github.png"></a>
+            <a href="mailto:matei.eduard@proton.me"><img class="contact-icon" src="images/email.png" alt="Email"></a>
+            <a href="https://www.linkedin.com/in/eduard-matei-4413531b8/"><img class="contact-icon" src="images/linkedin.png" alt="LinkedIn"></a>
+            <a href="https://discord.com/users/244141830466174976"><img class="contact-icon" src="images/discord.webp" alt="Discord"></a>
+            <a href="https://github.com/lexofficial29"><img class="contact-icon" src="images/github.png" alt="GitHub"></a>
         </div>
     </div>
-    <br>
+
+    <footer>
+        <p>© 2026 Matei Eduard Gabriel</p>
+    </footer>
+
+    <script>
+        history.scrollRestoration = 'manual';
+        if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    </script>
 
 </body>
 </html>
